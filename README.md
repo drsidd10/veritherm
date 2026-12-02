@@ -172,9 +172,9 @@ benchmark_transient.py
 01_plane_wall.ipynb
 02_cylinder.ipynb
 03_sphere.ipynb
-06_btms.ipynb
-07_power_electronics.ipynb
-08_aero_fan_blade.ipynb
+04_btms.ipynb
+05_power_electronics.ipynb
+06_aero_fan_blade.ipynb
 ```
 
 Each notebook includes:
