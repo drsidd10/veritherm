@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+
+title: "VeriTherm"
+
+message: >
+  If you use VeriTherm in research, education,
+  engineering analysis, verification studies,
+  or derivative work, please cite the repository
+  using the metadata contained in this file.
+
+type: software
+
+authors:
+  - family-names: "Kulkarni"
+    given-names: "Siddharth"
+    name-particle: "Dr"
+    orcid: "https://orcid.org/0000-0001-5516-4932"
+
+repository-code: "https://github.com/drsidd10/veritherm"
+
+url: "https://github.com/drsidd10/veritherm"
+
+identifiers:
+  - type: url
+    value: "https://github.com/drsidd10/veritherm"
+
+abstract: >
+  VeriTherm is an engineering-first thermal analysis
+  framework integrating analytical heat transfer,
+  finite-difference numerical methods, verification
+  methodology, benchmark assessment and systems-engineering
+  governance into a single traceable workflow.
+
+  The repository provides analytical conduction models,
+  transient thermal solvers, verification utilities,
+  engineering application studies and qualification artefacts
+  intended to demonstrate engineering best practice in the
+  development, verification and communication of thermal models.
+
+keywords:
+  - heat transfer
+  - thermal engineering
+  - conduction
+  - finite difference method
+  - numerical methods
+  - verification
+  - validation
+  - engineering simulation
+  - thermal management
+  - battery thermal management system
+  - power electronics
+  - aerospace
+  - systems engineering
+
+license: MIT
+
+version: 0.1.0
+
+date-released: 2026-12-01
+
+preferred-citation:
+  type: software
+
+  authors:
+    - family-names: "Kulkarni"
+      given-names: "Siddharth"
+      name-particle: "Dr"
+
+  title: "VeriTherm"
+
+  version: "0.1.0"
+
+  date-released: 2026-12-01
+
+  url: "https://github.com/drsidd10/veritherm"

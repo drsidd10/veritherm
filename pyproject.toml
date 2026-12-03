@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veritherm"
+version = "0.1.0"
+description = "Engineering-first thermal analysis framework integrating analytical heat transfer, numerical methods, verification methodology and systems-engineering governance."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+authors = [
+    { name = "Dr Siddharth Kulkarni" }
+]
+
+keywords = [
+    "heat-transfer",
+    "thermal-engineering",
+    "conduction",
+    "finite-difference",
+    "engineering-verification",
+    "battery-thermal-management",
+    "power-electronics",
+    "aerospace",
+    "systems-engineering"
+]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "Intended Audience :: Manufacturing",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Visualisation"
+]
+
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=6.0",
+    "jupyter>=1.1",
+    "notebook>=7.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/drsidd10/veritherm"
+Repository = "https://github.com/drsidd10/veritherm"
+Issues = "https://github.com/drsidd10/veritherm/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v"
+
+[tool.coverage.run]
+source = ["src/veritherm"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
